@@ -19,4 +19,4 @@ After soldering some of the components was all said in done, I wanted to make th
 
 The final implementation was more resembling of a handheld device. In this design, I had changed up the buttons to make more sense than a row of buttons. The button at the top was up movement, the bottom was down, and left/right followed, respectively. To get this more traditional composition I had to solder the resistors and capacitors to the buttons along with a few jumpers to complete the connections. The potentiometer is attached to a cutout on the side of the box so the player can control the brightness at any time. At this time, the two games were completed, and the menu screen showed the user how to access each game. 
 
-### [To learn more about the games and software click here]
+### [To learn more about the games and software click here](https://github.com/jramey2016/ESGameBoy/wiki/Game-Software-Overview)

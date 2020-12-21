@@ -10,3 +10,5 @@ Shown in the images above is the first game that is programmed into the device. 
 ### Game 2: Hurdles 
 
 ![](https://i.imgur.com/F38Gxm2.png)
+
+Shown in the images above is the second game that is programmed into the device. The character is the human running towards the hurdles marked as “/”. The idea behind this game is timing. For every 10 hurdles, you jump over your score will display. Once you have completed 50 consecutive jumps you get a game-winning screen. If you do trip over a hurdle you will return to the main menu. 

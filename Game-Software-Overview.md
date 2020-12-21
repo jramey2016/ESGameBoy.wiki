@@ -5,4 +5,6 @@ The software begins by initializing the screen and displaying the menu. This ini
 ### Game 1: Spider Crawl
 ![](https://i.imgur.com/GwkB7CY.png)
 
-Shown in the images above is the first game that is programed into the device. The character in this game is shown as a ‘#’ or as I call it, a spider. The lines move towards you and your end goal is to move to the other end of the screen without hitting the walls that scroll from right to left. The user can control the sprite with the 4 buttons. Movement includes up, down, left, and right. If you do make it to the other end of the screen you will level up. There are 5 levels programmed into this game, each level changes the layout. If you complete all 5 levels, you are met with a game-winning screen. 
+Shown in the images above is the first game that is programmed into the device. The character in this game is shown as a ‘#’ or as I call it, a spider. The lines move towards you and your end goal is to move to the other end of the screen without hitting the walls that scroll from right to left. The user can control the sprite with the 4 buttons. Movement includes up, down, left, and right. If you do make it to the other end of the screen you will level up. There are 5 levels programmed into this game, each level changes the layout. If you complete all 5 levels, you are met with a game-winning screen.
+
+### Game 2: Hurdles 

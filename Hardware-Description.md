@@ -6,4 +6,4 @@ This initial implementation only had one game loaded on it and was quite simple 
 
 ### Second implementation
 
-[Imgur](https://i.imgur.com/CO1vXaC.png)
+![](https://i.imgur.com/CO1vXaC.png)

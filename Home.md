@@ -1,1 +1,5 @@
-Welcome to the EmbeddedSystemsGameBoy wiki!
+# Welcome to the EmbeddedSystemsGameBoy wiki!
+
+- Hardware Overview
+
+- Game/Software Overview
